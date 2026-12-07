@@ -305,6 +305,12 @@ não faz parte do site.
 
 - **05/11/2026**: o Paulo mandou dois Word. O **Projeto** (modelo de projeto de ação ou evento: identificação, dados gerais, plano de ação, recursos materiais; os exemplos "Agosto Dourado" são do modelo) entrou em `ANEXOS ADMINISTRATIVO` como "Projeto de ação ou evento - plano de ação e recursos", sem nome nas propriedades. O **"Pedidos materiais e outros"** NÃO foi publicado: tem o mesmo texto do "Pedido de materiais - almoxarifado e ata de registro de preços (Anexo V)" que já está no ar.
 
+- **07/12/2026**: entrou em `FORMULARIOS ASSISTENCIAIS` a **Ficha de atendimento para PrEP (prescrição e dispensação)**, a
+  "02 - Ficha de Atendimento para PrEP" do Ministério (maio/2021), que o Paulo mandou como "PRESCRIÇÃO DE PREP". Conferida em
+  branco: o texto da página só tem os rótulos, e as propriedades não têm autor (Creator/Producer PDFium). **Não é preenchível**:
+  foi salva por "Imprimir como PDF" (os objetos de campo ficaram soltos, sem AcroForm nem anotação na página; o pdf.js não acha
+  campo nenhum), então é para imprimir e preencher à mão.
+
 ## Pendências
 
 - **A publicação não é automática, e o Paulo esperou que fosse** (22/09/2026: "já coloquei várias

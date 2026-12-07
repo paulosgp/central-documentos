@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-05T13:35:26.863Z",
+  "geradoEm": "2026-12-07T16:52:41.831Z",
   "categorias": [
     {
       "id": "rh-e-servidor",
@@ -129,6 +129,13 @@
       "id": "formularios-assistenciais",
       "nome": "Formulários assistenciais",
       "materiais": [
+        {
+          "titulo": "Ficha de atendimento para PrEP (prescrição e dispensação)",
+          "arquivo": "MATERIAIS PUBLICADOS/FORMULARIOS ASSISTENCIAIS/Ficha de atendimento para PrEP (prescrição e dispensação).pdf",
+          "tipo": "pdf",
+          "tamanho": 73579,
+          "atualizadoEm": "2026-12-07"
+        },
         {
           "titulo": "Relatório mensal de oxigênio",
           "arquivo": "MATERIAIS PUBLICADOS/FORMULARIOS ASSISTENCIAIS/Relatório mensal de oxigênio.pdf",
