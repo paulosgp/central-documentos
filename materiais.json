@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T16:52:41.831Z",
+  "geradoEm": "2026-12-25T06:14:14.849Z",
   "categorias": [
     {
       "id": "rh-e-servidor",
@@ -327,19 +327,6 @@
           "arquivo": "MATERIAIS PUBLICADOS/INDICADORES APS/C7 - Cuidado da mulher na prevenção do câncer.pdf",
           "tipo": "pdf",
           "tamanho": 550921,
-          "atualizadoEm": "2026-09-25"
-        }
-      ]
-    },
-    {
-      "id": "condutas-clinicas",
-      "nome": "Condutas clínicas",
-      "materiais": [
-        {
-          "titulo": "Citopatológico - condutas diante do resultado",
-          "arquivo": "MATERIAIS PUBLICADOS/CONDUTAS CLINICAS/Citopatológico - condutas diante do resultado.pdf",
-          "tipo": "pdf",
-          "tamanho": 337019,
           "atualizadoEm": "2026-09-25"
         }
       ]
