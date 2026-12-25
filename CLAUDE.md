@@ -253,6 +253,11 @@ não faz parte do site.
   pessoal (seção acima) passou a ser regra. Entrou a **Ata de reunião** em `OFICIOS E MEMORANDOS`,
   cuja categoria passou a se chamar "Ofícios, memorandos e atas" (abaixo). Ficaram 34 materiais em
   7 categorias.
+
+**As condutas do citopatológico saíram do ar em 25/12/2026** (Paulo): o PDF mandava repetir o exame todo ano, e a regra de hoje é a
+cada 3 anos (5 anos depois de um DNA-HPV não detectado), e tinha um trecho marcado em amarelo. Era o único da categoria, que por isso
+não aparece no site. A cópia para atualizar está em `../Documentos/Central - documentos a atualizar/`; só volta depois de revisado.
+
 - **A Ata de reunião foi feita pelo Claude**, a pedido do Paulo ("um modelo de ATA de reuniões do
   município com espaço para assinaturas"). Parte do `Anexo VI - Memorando.docx`, copiado e com o
   corpo trocado, para herdar sem esforço o cabeçalho com o brasão, o rodapé com o endereço da
