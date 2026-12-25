@@ -257,6 +257,8 @@ não faz parte do site.
 **As condutas do citopatológico saíram do ar em 25/12/2026** (Paulo): o PDF mandava repetir o exame todo ano, e a regra de hoje é a
 cada 3 anos (5 anos depois de um DNA-HPV não detectado), e tinha um trecho marcado em amarelo. Era o único da categoria, que por isso
 não aparece no site. A cópia para atualizar está em `../Documentos/Central - documentos a atualizar/`; só volta depois de revisado.
+O texto novo das condutas (citopatológico e DNA-HPV) está em revisão no painel da Comissão (`../CLAUDE.md`, "O painel Biblioteca de
+protocolos e POPs"): a folha nova sai do Protocolo de Saúde da Mulher versão 02, depois de assinado, nunca antes.
 
 - **A Ata de reunião foi feita pelo Claude**, a pedido do Paulo ("um modelo de ATA de reuniões do
   município com espaço para assinaturas"). Parte do `Anexo VI - Memorando.docx`, copiado e com o
