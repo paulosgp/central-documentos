@@ -316,6 +316,14 @@ não aparece no site. A cópia para atualizar está em `../Documentos/Central - 
   foi salva por "Imprimir como PDF" (os objetos de campo ficaram soltos, sem AcroForm nem anotação na página; o pdf.js não acha
   campo nenhum), então é para imprimir e preencher à mão.
 
+- **27/12/2026 (a publicar só com o "sim" do Paulo): sete arquivos de `RH E SERVIDOR` deram lugar ao aviso "Agora é no RH Saúde"**:
+  férias (Anexo VII), SASE (Word e PDF), planilha de horas extras, cartão ponto, dados do contrato de estágio e férias de
+  estagiário. São os que o RH Saúde faz para a rede inteira (o RH gera ou lança por quem não tem acesso). A lista do aviso é
+  `NO_RH_SAUDE`, no `index.html`, e responde também à busca. **Ficaram de propósito:** a declaração para licença (no RH Saúde só a
+  própria pessoa gera), a escala e o memorando ao RH (o RH só os vê; setor que não usa o sistema ainda precisa do modelo), e o que o
+  RH Saúde não tem (advertência, suspensão, AVS, relatório de viagem, EPI, ata). Os modelos em branco ficam com o RH, para quem não
+  tem login. **O curso da Trilha usa o modelo de férias como exemplo em quase todas as imagens**: refazer junto da publicação.
+
 ## Pendências
 
 - **A publicação não é automática, e o Paulo esperou que fosse** (22/09/2026: "já coloquei várias

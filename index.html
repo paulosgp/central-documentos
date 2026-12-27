@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Modelos, fichas e formulários da Secretaria Municipal da Saúde de São Mateus do Sul, para baixar: memorando, solicitação de férias, ponto manual, formulários assistenciais.">
+<meta name="description" content="Modelos, fichas e formulários da Secretaria Municipal da Saúde de São Mateus do Sul, para baixar: memorandos, atas, formulários assistenciais.">
 <meta name="theme-color" content="#0e8c4a">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/svg+xml" href="logo-central.svg">
@@ -107,6 +107,18 @@ h2 small{letter-spacing:0;text-transform:none;font-weight:400;margin-left:8px}
 .baixar svg{width:16px;height:16px}
 @media (max-width:420px){.baixar span{display:none}.baixar{padding:9px 11px}}
 
+/* O aviso que ficou no lugar dos formulários de RH (27/12/2026). */
+.aviso-rh{background:var(--chip);border:1.5px solid var(--verde);border-radius:14px;padding:16px 18px;margin:16px 0 12px}
+.aviso-rh h3{font-family:Archivo,"Segoe UI",system-ui,sans-serif;font-size:19px;line-height:1.25;margin:0 0 4px}
+.aviso-rh p{margin:0}
+.aviso-rh ul{margin:8px 0 14px;padding-left:20px}
+.aviso-rh li{margin:3px 0}
+.abrir-rh{display:inline-flex;align-items:center;min-height:48px;background:var(--verde-forte);color:var(--card);
+  font-weight:700;text-decoration:none;padding:10px 20px;border-radius:999px}
+.abrir-rh:hover{text-decoration:underline}
+.abrir-rh:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+.aviso-rh .sem-login{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+
 .vazio,.erro{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:18px;color:var(--muted);margin-top:16px}
 .erro{border-style:solid;border-color:var(--erro-borda);color:var(--erro-ink)}
 [hidden]{display:none!important}
@@ -174,7 +186,7 @@ dialog.previa::backdrop{background:rgba(10,20,15,.6)}
 
   <div class="busca">
     <label for="q">Buscar documento pelo nome</label>
-    <input id="q" type="search" placeholder="Buscar pelo nome: férias, memorando…" autocomplete="off" hidden>
+    <input id="q" type="search" placeholder="Buscar pelo nome: ata, memorando…" autocomplete="off" hidden>
   </div>
 
   <nav class="chips" id="chips" aria-label="Categorias"></nav>
@@ -309,16 +321,40 @@ dialog.previa::backdrop{background:rgba(10,20,15,.6)}
     return el('div', { class: 'item' }, [ver, baixar]);
   }
 
+  // O que saiu daqui porque agora se faz no RH Saúde (Paulo, 27/12/2026). Fica no lugar dos formulários, no
+  // alto de "RH e servidor", e responde também à busca: quem procura "férias" acha o aviso, e não "Nada com esse nome".
+  var RH_SAUDE = 'https://rh.saudesaomateusdosul.com.br';
+  var NO_RH_SAUDE = [
+    { nome: 'Férias', texto: 'solicitação de férias (Anexo VII)' },
+    { nome: 'Hora extra', texto: 'solicitação (SASE) e planilha do mês. Quem abre o pedido é o RH', busca: 'horas extras autorização registro' },
+    { nome: 'Cartão ponto', texto: 'cartão ponto manual (Anexo IV)' },
+    { nome: 'Estágio', texto: 'dados para o contrato e férias de estagiário', busca: 'requerimento' }
+  ];
+  function avisoRh(q) {
+    var achados = NO_RH_SAUDE.filter(function (x) { return !q || normalizar(x.nome + ' ' + x.texto + ' ' + (x.busca || '')).indexOf(q) !== -1; });
+    if (!achados.length) return null;
+    return el('div', { class: 'aviso-rh' }, [
+      el('h3', { text: 'Agora é no RH Saúde' }),
+      el('p', { text: 'Estes formulários saíram daqui. O pedido é feito no sistema, que já preenche o papel:' }),
+      el('ul', {}, achados.map(function (x) { return el('li', {}, [el('b', { text: x.nome }), el('span', { text: ': ' + x.texto + '.' })]); })),
+      el('a', { class: 'abrir-rh', href: RH_SAUDE, target: '_blank', rel: 'noopener', text: 'Abrir o RH Saúde' }),
+      el('p', { class: 'sem-login' }, [el('b', { text: 'Não tem login? ' }), el('span', { text: 'Peça ao RH. Ele entrega o formulário e registra o pedido para você.' })])
+    ]);
+  }
+
   function render(filtro) {
     conteudo.textContent = '';
     var q = normalizar(filtro || '').trim();
     var total = 0;
+    var aviso = avisoRh(q);
+    if (aviso && q) { conteudo.appendChild(aviso); total = 1; }
     dados.categorias.forEach(function (c) {
       var lista = c.materiais.filter(function (m) { return !q || normalizar(m.titulo).indexOf(q) !== -1; });
       if (!lista.length) return;
       total += lista.length;
       var sec = el('section', { id: c.id });
       sec.appendChild(el('h2', { text: c.nome }, [el('small', { text: lista.length === 1 ? '1 documento' : lista.length + ' documentos' })]));
+      if (aviso && !q && c.id === 'rh-e-servidor') sec.appendChild(aviso);
       var ul = el('ul', { class: 'lista' });
       lista.forEach(function (m) { ul.appendChild(el('li', {}, [item(m)])); });
       sec.appendChild(ul);

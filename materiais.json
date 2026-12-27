@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-25T06:14:14.849Z",
+  "geradoEm": "2026-12-27T12:00:00.000Z",
   "categorias": [
     {
       "id": "rh-e-servidor",
@@ -20,20 +20,6 @@
           "atualizadoEm": "2026-09-25"
         },
         {
-          "titulo": "Cartão ponto manual (Anexo IV)",
-          "arquivo": "MATERIAIS PUBLICADOS/RH E SERVIDOR/Cartão ponto manual (Anexo IV).docx",
-          "tipo": "word",
-          "tamanho": 201434,
-          "atualizadoEm": "2026-09-25"
-        },
-        {
-          "titulo": "Dados para o contrato de estágio",
-          "arquivo": "MATERIAIS PUBLICADOS/RH E SERVIDOR/Dados para o contrato de estágio.docx",
-          "tipo": "word",
-          "tamanho": 15680,
-          "atualizadoEm": "2026-09-25"
-        },
-        {
           "titulo": "Declaração para licença por doença em pessoa da família",
           "arquivo": "MATERIAIS PUBLICADOS/RH E SERVIDOR/Declaração para licença por doença em pessoa da família.docx",
           "tipo": "word",
@@ -48,24 +34,10 @@
           "atualizadoEm": "2026-09-25"
         },
         {
-          "titulo": "Planilha registro de horas extras",
-          "arquivo": "MATERIAIS PUBLICADOS/RH E SERVIDOR/Planilha registro de horas extras.docx",
-          "tipo": "word",
-          "tamanho": 119699,
-          "atualizadoEm": "2026-09-25"
-        },
-        {
           "titulo": "Relatório de viagem",
           "arquivo": "MATERIAIS PUBLICADOS/RH E SERVIDOR/Relatório de viagem.docx",
           "tipo": "word",
           "tamanho": 97773,
-          "atualizadoEm": "2026-09-25"
-        },
-        {
-          "titulo": "Requerimento de férias de estagiário",
-          "arquivo": "MATERIAIS PUBLICADOS/RH E SERVIDOR/Requerimento de férias de estagiário.docx",
-          "tipo": "word",
-          "tamanho": 111405,
           "atualizadoEm": "2026-09-25"
         },
         {
@@ -74,27 +46,6 @@
           "tipo": "word",
           "tamanho": 76396,
           "atualizadoEm": "2026-09-25"
-        },
-        {
-          "titulo": "Solicitação de férias (Anexo VII)",
-          "arquivo": "MATERIAIS PUBLICADOS/RH E SERVIDOR/Solicitação de férias (Anexo VII).docx",
-          "tipo": "word",
-          "tamanho": 78072,
-          "atualizadoEm": "2026-09-29"
-        },
-        {
-          "titulo": "Solicitação e autorização de hora extra (SASE)",
-          "arquivo": "MATERIAIS PUBLICADOS/RH E SERVIDOR/Solicitação e autorização de hora extra (SASE).docx",
-          "tipo": "word",
-          "tamanho": 69867,
-          "atualizadoEm": "2026-10-22"
-        },
-        {
-          "titulo": "Solicitação e autorização de hora extra (SASE)",
-          "arquivo": "MATERIAIS PUBLICADOS/RH E SERVIDOR/Solicitação e autorização de hora extra (SASE).pdf",
-          "tipo": "pdf",
-          "tamanho": 129928,
-          "atualizadoEm": "2026-10-22"
         },
         {
           "titulo": "Suspensão disciplinar",
