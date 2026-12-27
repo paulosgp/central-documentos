@@ -136,11 +136,12 @@ PowerShell, porque mexer no XML à mão quebra formatação):
 - **Depois de limpar, reler tudo** procurando os nomes e números achados: um resto nos metadados
   (a escala ainda tinha o nome do Paulo no "último a salvar") só apareceu na segunda passada.
 
-**O que continua no histórico do Git.** Tirar o arquivo ou limpar o texto não apaga as versões já
-enviadas: o repositório é público, e a versão do Termo com as duas servidoras está nos commits de
-22/09 a 25/09. Apagar de lá exige reescrever o histórico e forçar o envio (`git filter-repo` +
-`push --force`), o que é irreversível e mexe no espelho `paulosgp/apps`. **Não foi feito sem o
-Paulo decidir.** Por isso a conferência tem de vir ANTES da primeira publicação, não depois.
+**O histórico do Git também é público.** Tirar o arquivo ou limpar o texto não apaga as versões já
+enviadas. Em 27/12/2026, com o sim do Paulo, a versão preenchida do Termo de gestor e fiscal saiu do
+histórico (`git filter-repo` + envio forçado), e **todos os commits a partir de 21/09/2026 mudaram de
+número**. Quem tem uma cópia antiga da pasta não deve juntar (`git pull` com merge) nem enviar: isso traria o
+arquivo de volta. O certo é `git fetch` e `git reset --hard origin/master`, guardando antes o que não foi
+enviado. Refazer o histórico é irreversível, então a conferência vem ANTES da primeira publicação.
 
 ## Curso na Trilha de Integração
 
