@@ -215,7 +215,8 @@ padrão.
   dias.
 - **Identidade visual copiada do Guia Saúde**: fontes locais (subconjunto latino, SIL OFL),
   cores do logotipo da SMS, os mesmos logotipos e ícones PNG (o brasão da Secretaria). Só o
-  `logo-central.svg` (pasta com seta para baixo, verde e azul do logotipo) é deste app; o
+  `logo-central.svg` (a pasta azul com a seta para baixo, só o desenho, sem quadro, desde 28/12/2026; os PNG e o
+  `favicon.ico` são o mesmo desenho, e o `icone-512-cheio.png` e o `apple-touch-icon.png` têm fundo branco) é deste app; o
   mesmo arquivo é o ícone do cartão no Guia Saúde.
 - **Colisão de nomes** (spec §2, item 3) não foi implementada: dois arquivos com o mesmo nome
   não coexistem na mesma pasta do Windows, então não há o que detectar.
