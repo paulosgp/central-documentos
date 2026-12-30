@@ -328,6 +328,12 @@ protocolos e POPs"): a folha nova sai do Protocolo de Saúde da Mulher versão 0
   RH Saúde não tem (advertência, suspensão, AVS, relatório de viagem, EPI, ata). Os modelos em branco ficam com o RH, para quem não
   tem login. **O curso da Trilha usa o modelo de férias como exemplo em quase todas as imagens**: refazer junto da publicação.
 
+- **30/12/2026**: a **Ata de reunião** em PDF (de 22/10) saiu e deu lugar a um modelo novo em Word, com o mesmo título, e entrou a
+  **Convocação para reunião**, também em Word, as duas em `OFICIOS E MEMORANDOS`. Feitas pelo Claude a pedido do Paulo, como modelo padrão
+  para qualquer reunião da Secretaria: timbrado da Saúde, campos clicáveis (data, tipo e modalidade são de escolher) e, na ata, a lista de
+  presença em página própria. Conferidas em branco, sem nome de pessoa no texto nem nas propriedades. O modelo em branco nunca leva assinatura. O PDF antigo
+  está no commit anterior. Não havia convocação na Central antes. O `materiais.json` foi editado só nessas entradas (ver a armadilha do clone novo).
+
 ## Pendências
 
 - **A publicação não é automática, e o Paulo esperou que fosse** (22/09/2026: "já coloquei várias

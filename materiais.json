@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-27T12:00:00.000Z",
+  "geradoEm": "2026-12-30T19:40:00.000Z",
   "categorias": [
     {
       "id": "rh-e-servidor",
@@ -62,10 +62,17 @@
       "materiais": [
         {
           "titulo": "Ata de reunião",
-          "arquivo": "MATERIAIS PUBLICADOS/OFICIOS E MEMORANDOS/Ata de reunião.pdf",
-          "tipo": "pdf",
-          "tamanho": 269313,
-          "atualizadoEm": "2026-10-22"
+          "arquivo": "MATERIAIS PUBLICADOS/OFICIOS E MEMORANDOS/Ata de reunião.docx",
+          "tipo": "word",
+          "tamanho": 1020535,
+          "atualizadoEm": "2026-12-30"
+        },
+        {
+          "titulo": "Convocação para reunião",
+          "arquivo": "MATERIAIS PUBLICADOS/OFICIOS E MEMORANDOS/Convocação para reunião.docx",
+          "tipo": "word",
+          "tamanho": 1018991,
+          "atualizadoEm": "2026-12-30"
         },
         {
           "titulo": "Memorando de envio de documentos ao RH",
